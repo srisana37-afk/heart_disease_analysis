@@ -54,18 +54,24 @@ Evaluated on a 10,000-record test split (`5,321` class `0` and `4,679` class `1`
 - `heart_disease_analysis.ipynb` — Complete notebook containing data preprocessing, visualizations, and Random Forest model evaluation
 - `README.md` — Project documentation and summary of findings
 - https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease_analysis.ipynb
-
+https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease.zip
 
 
 - 
 📚 References
 • Python Documentation: https://docs.python.org/
+
 • Pandas Documentation: https://pandas.pydata.org/
+
 • NumPy Documentation: https://numpy.org/
+
 • Scikit-learn Documentation: https://scikit-learn.org/stable/
+
 • Matplotlib Documentation: https://matplotlib.org/
+
 • Seaborn Documentation: https://seaborn.pydata.org/
 
 
 👩‍💻 Author
+
 Rizana Sherin
