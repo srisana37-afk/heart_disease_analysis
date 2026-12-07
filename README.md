@@ -9,7 +9,29 @@ This project explores key health indicators associated with heart disease and bu
 - **Target Variable:** `Heart_Disease` (Binary classification)
 - **Key Features Analyzed:** `Age`, `Diabetes`, `Cholesterol_Total`, `Previous_Heart_Attack`, `Systolic_BP`, `Diastolic_BP`, `BMI`, `Hypertension`, and `Heart_Rate`
 
-## Tools & Libraries
+## Exploratory data analysis and machine learning classification on a 50,000-record heart disease dataset using Python and Scikit-learn.
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Google Colab
+
+---
+
+## 📁 Project Structure
+
+```text
+heart_disease_analysis/
+├── heart_disease.zip              # Dataset
+├── heart_disease_analysis.ipynb   # Python EDA & ML Notebook
+└── README.md                      # Project Documentation Tools & Libraries
 - **Language:** Python
 - **Data Manipulation:** Pandas, NumPy
 - **Data Visualization:** Matplotlib, Seaborn
@@ -31,6 +53,8 @@ Evaluated on a 10,000-record test split (`5,321` class `0` and `4,679` class `1`
 - `heart_disease_analysis.ipynb` — Complete notebook containing data preprocessing, visualizations, and Random Forest model evaluation
 - `README.md` — Project documentation and summary of findings
 - https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease_analysis.ipynb
+https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease.zip(data set)
+- 
 📚 References
 • Python Documentation: https://docs.python.org/
 • Pandas Documentation: https://pandas.pydata.org/
@@ -38,5 +62,7 @@ Evaluated on a 10,000-record test split (`5,321` class `0` and `4,679` class `1`
 • Scikit-learn Documentation: https://scikit-learn.org/stable/
 • Matplotlib Documentation: https://matplotlib.org/
 • Seaborn Documentation: https://seaborn.pydata.org/
+
+
 👩‍💻 Author
 Rizana Sherin
