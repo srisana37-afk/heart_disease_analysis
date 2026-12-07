@@ -25,11 +25,12 @@ This project explores key health indicators associated with heart disease and bu
 
 ## 📁 Project Structure
 
-```text
 heart_disease_analysis/
 ├── heart_disease.zip              # Dataset
 ├── heart_disease_analysis.ipynb   # Python EDA & ML Notebook
 └── README.md                      # Project Documentation Tools & Libraries
+
+
 - **Language:** Python
 - **Data Manipulation:** Pandas, NumPy
 - **Data Visualization:** Matplotlib, Seaborn
@@ -54,7 +55,7 @@ Evaluated on a 10,000-record test split (`5,321` class `0` and `4,679` class `1`
 - `README.md` — Project documentation and summary of findings
 - https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease_analysis.ipynb
 
-https://github.com/srisana37-afk/heart_disease_analysis/blob/main/heart_disease.zip(data set)
+
 
 - 
 📚 References
